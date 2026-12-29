@@ -73,14 +73,6 @@ I am a Computer Science Engineering student at **Dayananda Sagar Academy of Tech
 - **Microsoft** — Describe Cloud Computing
 - **HackerRank** — [Python Certified](https://www.hackerrank.com/certificates/f70bd001591d)
 
-## GitHub
-
-<div align="center">
-
-![GitHub Streak](https://streak-stats.demolab.com?user=Vikasmv2007&theme=github-dark-blue&hide_border=true&background=0d1117)
-
-</div>
-
 <div align="center">
 
 **Open to internships, collaborations and ambitious ideas.**
